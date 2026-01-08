@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* small global polish */
+html {
+  scroll-behavior: smooth;
+}
